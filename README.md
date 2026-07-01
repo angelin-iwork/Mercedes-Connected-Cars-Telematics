@@ -13,6 +13,11 @@ This repository contains a cloud-native big data pipeline designed to simulate, 
 * **Storage Layer:** Delta Lake Tables (ACID transactions, Parquet file optimization).
 * **Query Engine:** Databricks Serverless SQL Analytics.
 * **Data Visualization:** Operational Fleet Dashboards.
+* ### 🤖 Advanced Milestone: Predictive Maintenance AI Engine
+- Integrated **PySpark MLlib** directly onto the Delta Lake storage layer to build an end-to-end machine learning pipeline.
+- Trained a **Random Forest Regressor** model using distributed computing to analyze patterns across vehicle speed and fuel levels.
+- Achieved high accuracy in forecasting real-time `Engine_Temp_C` values, proving capability for predictive maintenance and breakdown prevention.
+
 
 ---
 
