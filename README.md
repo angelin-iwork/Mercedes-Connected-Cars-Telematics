@@ -23,8 +23,10 @@ This repository contains a cloud-native big data pipeline designed to simulate, 
 
 ## 🏎️ Implementation Pipeline Steps
 
+<img width="1408" height="768" alt="1002828942" src="https://github.com/user-attachments/assets/b8c3a696-95eb-4a82-bc7b-ee2b7183b327" />
 ### 1. IoT Telematics Device Simulation
 Mocked an automotive edge device tracking core vehicle vitals including **VIN (Vehicle Identification Number)**, vehicle speed ($km/h$), engine temperature ($°C$), and fuel level percentage.
+
 
 ### 2. Distributed Batch Analytics (PySpark)
 Scaled the ingestion processing to a multi-vehicle batch array using distributed **Spark DataFrames**. Implemented real-time conditional logic thresholds to flag critical fleet emergencies:
